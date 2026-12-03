@@ -1,0 +1,11 @@
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+SQLAlchemy==2.1.9
+PyJWT==2.15.1
+APScheduler==3.11.3
+python-dotenv==1.2.4
+tzdata==2026.6
+# testing
+pytest==9.2.0
+httpx==0.29.0
+psycopg[binary]==3.3.9
